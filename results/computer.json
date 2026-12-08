@@ -1,0 +1,20 @@
+{
+    "captured_at":  "2026-12-08T12:49:45.0718010+08:00",
+    "computer":  "SEBASTIAN",
+    "cpu":  [
+                {
+                    "Name":  "AMD Ryzen 7 7735HS with Radeon Graphics        ",
+                    "NumberOfCores":  8,
+                    "NumberOfLogicalProcessors":  16
+                }
+            ],
+    "logical_processors":  16,
+    "os":  {
+               "Caption":  "Microsoft Windows 11 Home Single Language",
+               "Version":  "10.0.26300",
+               "OSArchitecture":  "64-bit",
+               "TotalVisibleMemorySize":  15982976
+           },
+    "ram_bytes":  16366567424,
+    "cim_capture_error":  null
+}

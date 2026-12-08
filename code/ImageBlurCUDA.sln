@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ImageBlurCUDA", "ImageBlurCUDA\ImageBlurCUDA.vcxproj", "{DA3E1BAF-88FD-4A3C-A0AC-A01F14D0DBF5}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ImageBlurSerial", "ImageBlurSerial\ImageBlurSerial.vcxproj", "{45D883D3-4BBB-4BF9-AA8A-5EBA8C01E194}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ImageBlurMPI", "ImageBlurMPI\ImageBlurMPI.vcxproj", "{3E668A5C-24AD-491B-9756-614B3C602636}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ImageBlurOpenMP", "ImageBlurOpenMP\ImageBlurOpenMP.vcxproj", "{68CBD921-2E12-4F95-95B2-3A65F18D50F6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DA3E1BAF-88FD-4A3C-A0AC-A01F14D0DBF5}.Debug|x64.ActiveCfg = Debug|x64
+		{DA3E1BAF-88FD-4A3C-A0AC-A01F14D0DBF5}.Debug|x64.Build.0 = Debug|x64
+		{DA3E1BAF-88FD-4A3C-A0AC-A01F14D0DBF5}.Release|x64.ActiveCfg = Release|x64
+		{DA3E1BAF-88FD-4A3C-A0AC-A01F14D0DBF5}.Release|x64.Build.0 = Release|x64
+		{45D883D3-4BBB-4BF9-AA8A-5EBA8C01E194}.Debug|x64.ActiveCfg = Debug|x64
+		{45D883D3-4BBB-4BF9-AA8A-5EBA8C01E194}.Debug|x64.Build.0 = Debug|x64
+		{45D883D3-4BBB-4BF9-AA8A-5EBA8C01E194}.Release|x64.ActiveCfg = Release|x64
+		{45D883D3-4BBB-4BF9-AA8A-5EBA8C01E194}.Release|x64.Build.0 = Release|x64
+		{3E668A5C-24AD-491B-9756-614B3C602636}.Debug|x64.ActiveCfg = Debug|x64
+		{3E668A5C-24AD-491B-9756-614B3C602636}.Debug|x64.Build.0 = Debug|x64
+		{3E668A5C-24AD-491B-9756-614B3C602636}.Release|x64.ActiveCfg = Release|x64
+		{3E668A5C-24AD-491B-9756-614B3C602636}.Release|x64.Build.0 = Release|x64
+		{68CBD921-2E12-4F95-95B2-3A65F18D50F6}.Debug|x64.ActiveCfg = Debug|x64
+		{68CBD921-2E12-4F95-95B2-3A65F18D50F6}.Debug|x64.Build.0 = Debug|x64
+		{68CBD921-2E12-4F95-95B2-3A65F18D50F6}.Release|x64.ActiveCfg = Release|x64
+		{68CBD921-2E12-4F95-95B2-3A65F18D50F6}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

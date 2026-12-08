@@ -1,0 +1,38 @@
+{
+  "protocol": "PDC_EXISTING_PROGRAMS_V1",
+  "machine": "SEBASTIAN",
+  "manifest_sha256": "17EC54FC0D6A766C3800E0FA94E155800F1A8289B96242B083635477EED69BBE",
+  "runs": 5,
+  "limit_images": 0,
+  "main_omp_threads": 16,
+  "main_mpi_processes": 4,
+  "workers": [
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "executables": {
+    "OpenMP": {
+      "Path": "ImageBlurOpenMP.exe",
+      "SHA256": "F5519275EDD47F2B82DC18E76721C6C61B9BA906EB8FA69C589D02C4854F62C7"
+    },
+    "Serial": {
+      "Path": "ImageBlurSerial.exe",
+      "SHA256": "0C52B0F7270306300AEF5556CDD6F8FB46918FE808B969E505181C5EF2BFF806"
+    },
+    "MPI": {
+      "Path": "ImageBlurMPI.exe",
+      "SHA256": "2A467247A3F6254F9CF0D965B216AE5BFA48E6F3C3EEA0F1723C690BE5CB0798"
+    },
+    "CUDA": {
+      "Path": "ImageBlurCUDA.exe",
+      "SHA256": "71095A4C243AACA51B22D5D648EB9E8B689B42C0EB95026E9C6CEFB718CD8C4F"
+    }
+  },
+  "mpi_launcher": "mpiexec.exe",
+  "mpi_sha256": "161D18AC9F66D28ADD3AEC8719F834297D0DC08CE07EC536C8AED5A9172FCA8E",
+  "timing_note": "Existing program timers only. Serial/MPI/CUDA: 5 separate launches by default, no explicit warm-up. OpenMP: one launch, one excluded in-process warm-up and five internal samples. Different warm-up/lifecycle procedures remain a limitation. PNG writing and launch costs are outside reported computation timers.",
+  "input_note": "Unmodified programs hardcode input.jpeg. Each isolated job copies its manifest BMP to that working filename; stb_image detects BMP from its contents. Original dataset filenames remain .bmp. No project input is changed."
+}

@@ -1,0 +1,1 @@
+100 images x 4 implementations; 5 samples each. All tested outputs match Serial. Worker counts: 1,2,4,8,16. Finished: 2026-12-08T13:12:37.6576802+08:00

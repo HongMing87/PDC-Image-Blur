@@ -1,0 +1,3 @@
+Existing program timers only. Serial/MPI/CUDA: 5 separate launches by default, no explicit warm-up. OpenMP: one launch, one excluded in-process warm-up and five internal samples. Different warm-up/lifecycle procedures remain a limitation. PNG writing and launch costs are outside reported computation timers.
+
+Unmodified programs hardcode input.jpeg. Each isolated job copies its manifest BMP to that working filename; stb_image detects BMP from its contents. Original dataset filenames remain .bmp. No project input is changed.

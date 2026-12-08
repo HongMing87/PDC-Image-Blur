@@ -1,0 +1,83 @@
+{
+  "archive_sha256": "5a6dbcf5b45496359a3335d477d2ce77f367ac8fafbe2e57a6171e2804a5a0a5",
+  "archive_bytes": 375461855,
+  "parts": [
+    {
+      "file": "dataset_100.zip.part001",
+      "bytes": 25165824,
+      "sha256": "dc3f2fdb46bca74bd4e26cd8a495312c41fd4f8818aa22a47ba7a3e93be6ce71"
+    },
+    {
+      "file": "dataset_100.zip.part002",
+      "bytes": 25165824,
+      "sha256": "2b01e07972ab0cd71c5fde61687ff5ce485732e737f9f2992b05dd69bdfbbe74"
+    },
+    {
+      "file": "dataset_100.zip.part003",
+      "bytes": 25165824,
+      "sha256": "111b51348bcf10ed35310e9f716fe2ad0d3290b55841c4a3b9103e43a649d2e8"
+    },
+    {
+      "file": "dataset_100.zip.part004",
+      "bytes": 25165824,
+      "sha256": "9477addc7712622adaf1e687088825c2a80f863f765d2bc88e6f55c98f5e3755"
+    },
+    {
+      "file": "dataset_100.zip.part005",
+      "bytes": 25165824,
+      "sha256": "9d3d04ac05b890ba426c0a178fe946e23c2e1a0543f963ad78fc98a29819c2d6"
+    },
+    {
+      "file": "dataset_100.zip.part006",
+      "bytes": 25165824,
+      "sha256": "cfb15677d603b70090850d7d61642a5b00e569a2cf56de1f7e620bd192a4f75a"
+    },
+    {
+      "file": "dataset_100.zip.part007",
+      "bytes": 25165824,
+      "sha256": "77d60a2097254fa8e3ecce55532253f38ee841ef95e628977ba5fa096618cf3f"
+    },
+    {
+      "file": "dataset_100.zip.part008",
+      "bytes": 25165824,
+      "sha256": "f774066e713a0336f323804c9f9e4fc2ca0c660fd80c3b3ee2d75e8b3414ee8c"
+    },
+    {
+      "file": "dataset_100.zip.part009",
+      "bytes": 25165824,
+      "sha256": "21eaba3d8672c27c13297a7746e5b0c5f74dac6516116a94cbee8400a6f09c7f"
+    },
+    {
+      "file": "dataset_100.zip.part010",
+      "bytes": 25165824,
+      "sha256": "55128bad620c22fbf6194dbcd2b461c42e240d7a6426d6608451f4f23038fae9"
+    },
+    {
+      "file": "dataset_100.zip.part011",
+      "bytes": 25165824,
+      "sha256": "c62899d455e294c6154d04b48d9d077406bfbab7ee1bc6ccb8b52c5e0bbb1436"
+    },
+    {
+      "file": "dataset_100.zip.part012",
+      "bytes": 25165824,
+      "sha256": "0c0c1f44b16e7817c5e6b2905274fdf4321bc2ec1b54b1fbd86e40edb6e6ca1d"
+    },
+    {
+      "file": "dataset_100.zip.part013",
+      "bytes": 25165824,
+      "sha256": "8d149ec622a78acedb9d38846c6b69227d919a79dac542a7b0c0ce596bfa6147"
+    },
+    {
+      "file": "dataset_100.zip.part014",
+      "bytes": 25165824,
+      "sha256": "5985c9b204e668610007ddd80c9a2a8fc0dbe63d2f546c1d228f75ea052d6d1f"
+    },
+    {
+      "file": "dataset_100.zip.part015",
+      "bytes": 23140319,
+      "sha256": "05ccc3daa4fc914766f345fdf9e7597d7ddffa3f2c17aaf5f12834b8823806c6"
+    }
+  ],
+  "dataset_images": 100,
+  "uncompressed_bmp_bytes": 801744836
+}

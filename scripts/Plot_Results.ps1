@@ -1,10 +1,13 @@
+param([string]$SummaryPath, [string]$OutputDirectory)
 $ErrorActionPreference='Stop'
 Add-Type -AssemblyName System.Drawing
 Add-Type -Path 'C:\Windows\Microsoft.NET\Framework64\v4.0.30319\System.Windows.Forms.DataVisualization.dll'
 [Threading.Thread]::CurrentThread.CurrentCulture=[Globalization.CultureInfo]::InvariantCulture
 $repo=Split-Path $PSScriptRoot -Parent
-$rows=@(Import-Csv (Join-Path $repo 'results\summary.csv'))
-$out=Join-Path $repo 'figures'
+if (!$SummaryPath) { $SummaryPath=Join-Path $repo 'results\summary.csv' }
+if (!$OutputDirectory) { $OutputDirectory=Join-Path $repo 'figures' }
+$rows=@(Import-Csv -LiteralPath $SummaryPath)
+$out=$OutputDirectory
 New-Item -ItemType Directory -Force -Path $out | Out-Null
 function Chart([string]$title,[string]$xTitle,[string]$yTitle) {
     $c=New-Object Windows.Forms.DataVisualization.Charting.Chart
